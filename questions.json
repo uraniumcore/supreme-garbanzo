@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "question": "A background printing service continues running after all users log out. Which explains this behavior?",
+    "options": [
+      "The service runs as a daemon",
+      "The shell keeps processes alive",
+      "The GUI manages background jobs",
+      "The bootloader stores active tasks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 2,
+    "question": "A user runs a command and the output is written into a file instead of the screen. Which shell feature enables this?",
+    "options": [
+      "Process scheduling",
+      "I/O redirection",
+      "Command history",
+      "Service control"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 3,
+    "question": "Which command searches file content instead of filenames?",
+    "options": [
+      "locate",
+      "find",
+      "grep",
+      "which"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 4,
+    "question": "A user executes: `chmod g-w file.txt`. What changes?",
+    "options": [
+      "Owner loses write",
+      "Group loses write",
+      "Others lose write",
+      "All lose write"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 5,
+    "question": "Which command changes file ownership?",
+    "options": [
+      "chmod",
+      "chown",
+      "adduser",
+      "alias"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 6,
+    "question": "Which situation requires `kill -9` instead of plain `kill`?",
+    "options": [
+      "Process uses high memory",
+      "Process ignores TERM signal",
+      "Process runs in foreground",
+      "Process started by root"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 7,
+    "question": "Which directory stores system-level service files?",
+    "options": [
+      "~/.config/systemd/user",
+      "/var/spool/cron",
+      "/etc/systemd/system",
+      "/home/systemd"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 8,
+    "question": "Which command shows filesystem type along with disk usage?",
+    "options": [
+      "df -h",
+      "df -Th",
+      "du -sh",
+      "lsblk"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 9,
+    "question": "If the original file of a symbolic link is deleted, what happens?",
+    "options": [
+      "Symlink becomes broken",
+      "Data preserved inside link",
+      "Inode reassigned",
+      "Link becomes hard link"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "question": "Which option of the `head` command will display only the first five lines of a file?",
+    "options": [
+      "No option needed; head displays only five lines by default",
+      "-n",
+      "-l 5",
+      "-n 5"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 11,
+    "question": "Select the command that can report the location of a command:",
+    "options": [
+      "where",
+      "what",
+      "which"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 12,
+    "question": "Which option for the `wc` command will print the number of lines in a file?",
+    "options": [
+      "-w",
+      "-l",
+      "-C",
+      "-L"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 13,
+    "question": "Which are appropriate editors for writing shell scripts? (choose two)",
+    "options": [
+      "nano",
+      "LibreOffice Writer",
+      "/bin/bash",
+      "vi",
+      "Firefox"
+    ],
+    "correct": [0, 3],
+    "multi": true
+  },
+  {
+    "id": 14,
+    "question": "The semicolon (;) can be used to separate multiple commands to be executed in order. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "question": "Embedded Systems means:",
+    "options": [
+      "You can view the software's source code",
+      "Businesses cannot charge anything for the software, only the hardware",
+      "Users must support the systems themselves",
+      "Systems designed to do a specific task on hardware optimized for only that purpose",
+      "Companies must share their changes"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 16,
+    "question": "Which command enables a service to start at boot?",
+    "options": [
+      "systemctl activate <service>",
+      "systemctl run <service>",
+      "systemctl enable <service>",
+      "systemctl autostart <service>"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 17,
+    "question": "Which command makes a script executable?",
+    "options": [
+      "chmod run script.sh",
+      "chmod exec script.sh",
+      "chmod 755 script.sh",
+      "systemctl start script.sh"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 18,
+    "question": "In numeric permissions, what does \"7\" mean?",
+    "options": [
+      "r--",
+      "rw-",
+      "---",
+      "rwx"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 19,
+    "question": "Which access model assigns permissions directly to individual users?",
+    "options": [
+      "RBAC",
+      "ACL",
+      "User-Based Access Control",
+      "Mandatory Access Control"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "question": "What happens if you delete a file with a hard link?",
+    "options": [
+      "Both copies are deleted",
+      "Data stays until all links are deleted",
+      "Hard link breaks immediately",
+      "File becomes hidden"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 21,
+    "question": "A user removes `/bin` but keeps `/usr/bin`. The system fails during early boot. Why?",
+    "options": [
+      "/usr/bin replaces /bin",
+      "/bin holds essential system binaries",
+      "/usr loads before root",
+      "/usr/bin contains bootloader files"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 22,
+    "question": "A command's output becomes another command's input. What mechanism is used?",
+    "options": [
+      "Aliasing",
+      "Redirection",
+      "Piping",
+      "Exporting"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 23,
+    "question": "Why does `tar` alone not reduce file size?",
+    "options": [
+      "Uses no algorithm",
+      "Only combines files",
+      "Encrypts content",
+      "Requires sudo"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 24,
+    "question": "Which environment variable controls command search path?",
+    "options": [
+      "HOME",
+      "TERM",
+      "PATH",
+      "USER"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 25,
+    "question": "What does `grep -c pattern file` return?",
+    "options": [
+      "Matching lines",
+      "Matching words",
+      "Count of matches",
+      "Sorted output"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 26,
+    "question": "A user writes: `false && echo success`. What happens?",
+    "options": [
+      "success prints",
+      "Nothing prints",
+      "Both run",
+      "false skipped"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 27,
+    "question": "A script has `#!/bin/bash` but lacks execute permission. What happens when running `./script.sh`?",
+    "options": [
+      "Executes normally",
+      "Permission denied",
+      "Runs in background",
+      "Runs via cron"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 28,
+    "question": "A directory has permission 755. Which is true?",
+    "options": [
+      "Others can write",
+      "Group cannot read",
+      "Owner full access",
+      "No execute bit"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 29,
+    "question": "Which model assigns permissions based on roles instead of users?",
+    "options": [
+      "ACL",
+      "RBAC",
+      "DAC",
+      "inode"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 30,
+    "question": "To output messages to the screen, use the _______ command:",
+    "options": [
+      "type",
+      "display",
+      "echo",
+      "print"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 31,
+    "question": "Which option(s) can be used to prevent `cp` from overwriting an existing file? (choose two)",
+    "options": [
+      "-N",
+      "-i",
+      "-n",
+      "-z"
+    ],
+    "correct": [1, 2],
+    "multi": true
+  },
+  {
+    "id": 32,
+    "question": "To search the man page sections for the keyword \"example\", which command lines could you execute? (choose two)",
+    "options": [
+      "apropos example",
+      "man -f example",
+      "whatis example",
+      "man -k example"
+    ],
+    "correct": [0, 3],
+    "multi": true
+  },
+  {
+    "id": 33,
+    "question": "Open source means: (choose two)",
+    "options": [
+      "You must support the software you share",
+      "You cannot charge anything for the software",
+      "You can modify the software's source code",
+      "You must share your changes",
+      "You can view the software's source code"
+    ],
+    "correct": [2, 4],
+    "multi": true
+  },
+  {
+    "id": 34,
+    "question": "The most common shell used for Linux distributions is the _______ shell.",
+    "options": [
+      "Zsh",
+      "Bash",
+      "Tcsh",
+      "Fish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 35,
+    "question": "Which option can be used with the `rm` command to prompt before deleting?",
+    "options": [
+      "-l",
+      "-A",
+      "-i",
+      "-P"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 36,
+    "question": "What does the \"x\" permission mean for files?",
+    "options": [
+      "Read",
+      "Write",
+      "Execute",
+      "Rename"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 37,
+    "question": "Environment variables are:",
+    "options": [
+      "Always permanent",
+      "Used to configure system behavior",
+      "Only accessible to root",
+      "Stored in /etc/env/default"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 38,
+    "question": "In Linux, which of the following is treated as a file?",
+    "options": [
+      "Only text documents",
+      "Only executable programs",
+      "Files, devices, sockets, pipes",
+      "Only hardware devices"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 39,
+    "question": "What does the `getfacl` command do?",
+    "options": [
+      "Changes file ownership",
+      "Displays Access Control List",
+      "Removes ACL rules",
+      "Creates new users"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 40,
+    "question": "Which command creates a symbolic link?",
+    "options": [
+      "ln -hard original.txt link.txt",
+      "ln original.txt link.txt",
+      "ln -s original.txt symlink.txt",
+      "link -s original symlink"
+    ],
+    "correct": 2
+  }
+]
