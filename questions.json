@@ -140,7 +140,10 @@
       "vi",
       "Firefox"
     ],
-    "correct": [0, 3],
+    "correct": [
+      0,
+      3
+    ],
     "multi": true
   },
   {
@@ -338,7 +341,10 @@
       "-n",
       "-z"
     ],
-    "correct": [1, 2],
+    "correct": [
+      1,
+      2
+    ],
     "multi": true
   },
   {
@@ -350,7 +356,10 @@
       "whatis example",
       "man -k example"
     ],
-    "correct": [0, 3],
+    "correct": [
+      0,
+      3
+    ],
     "multi": true
   },
   {
@@ -363,7 +372,10 @@
       "You must share your changes",
       "You can view the software's source code"
     ],
-    "correct": [2, 4],
+    "correct": [
+      2,
+      4
+    ],
     "multi": true
   },
   {
@@ -442,5 +454,571 @@
       "link -s original symlink"
     ],
     "correct": 2
+  },
+  {
+    "id": 41,
+    "question": "The `fdisk` command is a tool used for working with the MBR partitioned disks. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 42,
+    "question": "64-bit platforms can access more memory than 32-bit platforms. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 43,
+    "question": "Source code refers to:",
+    "options": [
+      "A human-readable version of computer software",
+      "The version of a program that the computer runs on the CPU",
+      "The interface that software uses to talk to the kernel",
+      "The license that dictates how you may use and share the software"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 44,
+    "question": "In the command `tar -cvjf foo.tbz a b c`, what are a, b, and c?",
+    "options": [
+      "File names to be added to the archive",
+      "Matching operators; anything starting with a, b, or c will be added",
+      "Extra flags passed to tar",
+      "Nothing; -cvjf only expects one parameter",
+      "a is the directory prepended to files; b and c are files inside it"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 45,
+    "question": "Which of the following commands can be used to rename a file?",
+    "options": [
+      "rm",
+      "mv",
+      "name",
+      "cp"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 46,
+    "question": "When using the `cp` command, you must provide both a source and a destination. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 47,
+    "question": "The top-level directory on a Linux system is represented as:",
+    "options": [
+      "/home",
+      "C:",
+      "/root",
+      "/"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 48,
+    "question": "What option for the `ls` command will display all files, including hidden files?",
+    "options": [
+      "-L",
+      "-H",
+      "-w",
+      "-a"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 49,
+    "question": "The ________ command can be used to find any file, not just commands or man pages.",
+    "options": [
+      "locate",
+      "apropos",
+      "whereis",
+      "whatis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 50,
+    "question": "When reading a man page synopsis, items in square [ ] brackets are:",
+    "options": [
+      "Comments",
+      "Required arguments",
+      "Required options",
+      "Optional"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 51,
+    "question": "What does it mean when a work is placed in the public domain?",
+    "options": [
+      "You may not use the work for commercial purposes",
+      "The work was done by a government agency",
+      "You must redistribute changes to the software",
+      "The author has died",
+      "The author has relinquished the copyright on the work"
+    ],
+    "correct": 4
+  },
+  {
+    "id": 52,
+    "question": "Linux source code is available to:",
+    "options": [
+      "Anyone who has the knowledge needed to access it",
+      "Only employees of the Linux Foundation",
+      "Only university researchers with a government grant",
+      "Employees of the FBI, CIA and NSA with top secret clearance"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 53,
+    "question": "Cloud computing: (choose the best answer)",
+    "options": [
+      "Requires fewer resources because systems are shared among many users",
+      "Allows users in different geographical regions to work together in real time",
+      "Is useful for both business and home users",
+      "Is made possible by faster internet speeds",
+      "All are correct"
+    ],
+    "correct": 4
+  },
+  {
+    "id": 54,
+    "question": "Which of the following are traits of cloud computing? (choose two)",
+    "options": [
+      "Resources can be accessed from anywhere over a network",
+      "Scales IT resources so you pay for what you use",
+      "You own the hardware but pay for it over time",
+      "You don't have to worry about performance anymore",
+      "Only Linux works in cloud computing"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "multi": true
+  },
+  {
+    "id": 55,
+    "question": "The Linux platform that runs on mobile phones is called:",
+    "options": [
+      "iOS",
+      "MicroLinux",
+      "Android",
+      "Teledroid",
+      "LinuxMobile"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 56,
+    "question": "Linux distributions use this to add and remove software from the system:",
+    "options": [
+      "Bash",
+      "Package manager",
+      "Partitioning tool",
+      "Application Programming Interface (API)",
+      "Compiler"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 57,
+    "question": "A division of a hard drive may be referred to as a ______.",
+    "options": [
+      "block",
+      "partition",
+      "portion",
+      "label"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 58,
+    "question": "Which of the following commands will direct error messages to the file error.log?",
+    "options": [
+      "ls /root 2> error.log",
+      "ls /root >> error.log",
+      "ls /root $> error.log",
+      "ls /root > error.log"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 59,
+    "question": "The acronym CLI stands for:",
+    "options": [
+      "Computer Link Interpreter",
+      "Computer Line Interface",
+      "Command Line Interpreter",
+      "Command Line Interface"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 60,
+    "question": "You type `gzip myfile.tar`. What happens? (choose two)",
+    "options": [
+      "myfile.tar is unarchived into the current directory",
+      "myfile.tar is removed",
+      "An error; you forgot to specify the file with -f",
+      "myfile.tar.gz holds a compressed version of myfile.tar",
+      "An error; you forgot to pass the name of the output file"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multi": true
+  },
+  {
+    "id": 61,
+    "question": "The `touch` command can be used to: (choose two)",
+    "options": [
+      "Update the timestamp of existing files",
+      "Change a file's name",
+      "Create new files",
+      "Change ownership of a file"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multi": true
+  },
+  {
+    "id": 62,
+    "question": "The `ls` command without options or arguments...",
+    "options": [
+      "...prompts for a directory to list.",
+      "...generates an error as this command requires arguments.",
+      "...lists the contents of a user's home directory.",
+      "...lists the contents of the current directory."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 63,
+    "question": "The `cd` command by itself will take you to what directory?",
+    "options": [
+      "None; it is not a valid command",
+      "Your home directory",
+      "The directory above the current working directory",
+      "The system root directory"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 64,
+    "question": "To exit the `info` page, press:",
+    "options": [
+      "z",
+      "x",
+      "c",
+      "Q"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 65,
+    "question": "The command `man -k` is the same as the command `apropos`. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 66,
+    "question": "A pair of single quotes (' ') will prevent the shell from interpreting any metacharacter. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 67,
+    "question": "Which environment variable contains a list of directories that is searched for commands to execute?",
+    "options": [
+      "PATH",
+      "PS1",
+      "PS2",
+      "EXEC"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 68,
+    "question": "A copyleft provision in a software license means:",
+    "options": [
+      "If you redistribute the software, you must distribute the source to any changes you make",
+      "You may not link against third-party closed source software",
+      "You must provide support for your modifications",
+      "You give up your copyright to the software",
+      "You must provide free copies of the software if you use it"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 69,
+    "question": "A license where you don't have access to the source code is called:",
+    "options": [
+      "Impaired source",
+      "Sourceless",
+      "Open source",
+      "Closed source"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 70,
+    "question": "The Linux shell: (choose three)",
+    "options": [
+      "Has a scripting language",
+      "Allows you to launch programs",
+      "Has a built-in text editor",
+      "Is customizable",
+      "Is responsible for tracking the location of configuration files"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "multi": true,
+    "multiCount": 3
+  },
+  {
+    "id": 71,
+    "question": "The term for individual computers running multiple systems at the same time is:",
+    "options": [
+      "MultiRun",
+      "Virtualization",
+      "Distribution",
+      "Cloud priority",
+      "Googleization"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 72,
+    "question": "Bundling utilities, management tools, and application software with a Linux kernel is called:",
+    "options": [
+      "A text editor",
+      "A distribution of Linux",
+      "A trademark",
+      "A type of hardware"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 73,
+    "question": "Which command shows mounted filesystems with human-readable sizes?",
+    "options": [
+      "du -sh",
+      "df -h",
+      "lsblk -f",
+      "du -ah"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 74,
+    "question": "What does the `-d` option in `setfacl` mean?",
+    "options": [
+      "Delete ACL entry",
+      "Display ACL only",
+      "Set default ACL",
+      "Disable ACL"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 75,
+    "question": "What is the purpose of `systemctl --user daemon-reload`?",
+    "options": [
+      "Reboots the system",
+      "Reloads user-level systemd config",
+      "Reloads all kernel modules",
+      "Restarts all services"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 76,
+    "question": "The `ps` command shows only processes running in the current shell by default. True or False?",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 77,
+    "question": "Which command lists block devices with filesystem details?",
+    "options": [
+      "df -h",
+      "blkid",
+      "lsblk -f",
+      "mount"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 78,
+    "question": "Which command finds hidden files in the current directory only?",
+    "options": [
+      "find . -name \"*\"",
+      "find . -maxdepth 1 -name \".*\"",
+      "find / -type f",
+      "grep hidden"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 79,
+    "question": "Setting setgid on a directory...",
+    "options": [
+      "...is not allowed by the system.",
+      "...will allow scripts in the directory to be executed as the group owner of the directory.",
+      "...does nothing.",
+      "...will set the group owner of all files created in the directory to the group owner of the directory."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 80,
+    "question": "Which command lists all open files?",
+    "options": [
+      "vmstat",
+      "df -h",
+      "lsof",
+      "dmesg"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 81,
+    "question": "Which command lists all block devices?",
+    "options": [
+      "df -h",
+      "iostat -x",
+      "lsblk",
+      "du -sh *"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 82,
+    "question": "Hidden files in Linux start with:",
+    "options": [
+      "_",
+      "~",
+      ".",
+      "#"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 83,
+    "question": "What is the service state when it is starting up?",
+    "options": [
+      "active",
+      "deactivating",
+      "activating",
+      "reloading"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 84,
+    "question": "Which command removes a group from ACL?",
+    "options": [
+      "setfacl -m g:students /path",
+      "setfacl -x g:students /path",
+      "setfacl -d /path",
+      "chmod g-x /path"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 85,
+    "question": "What directory typically contains log files?",
+    "options": [
+      "/proc/loc",
+      "/log",
+      "/usr/log",
+      "/var/log"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 86,
+    "question": "What must be added at the top of a Bash script?",
+    "options": [
+      "#!/bin/sh or #!/bin/bash",
+      "#bash start",
+      "/bin/script",
+      "BEGIN BASH"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 87,
+    "question": "What does UUID represent?",
+    "options": [
+      "A partition name",
+      "Operating system version",
+      "A unique identifier for each partition",
+      "Mount point"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 88,
+    "question": "Which command lists hidden items only?",
+    "options": [
+      "ls -p",
+      "ls -d .*",
+      "ls -lh",
+      "ls hidden"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 89,
+    "question": "What is the main difference between `kill` and `pkill`?",
+    "options": [
+      "kill requires a PID; pkill can use process name or other patterns",
+      "pkill can only send SIGKILL; kill supports all signals",
+      "kill works on background jobs only; pkill works on all processes",
+      "pkill requires root privileges; kill does not"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 90,
+    "question": "Which command shows who is using a specific disk such as /dev/sda?",
+    "options": [
+      "lsof /dev/sda",
+      "lsblk",
+      "df -Th",
+      "iotop -b"
+    ],
+    "correct": 0
   }
 ]

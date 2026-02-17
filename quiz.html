@@ -372,8 +372,9 @@ function renderQuiz() {
 
     const num = document.createElement('div');
     num.className = 'q-num';
+    const multiCount = q.multiCount || 2;
     num.innerHTML = `Question ${qi + 1} of ${shuffledQuestions.length}` +
-      (isMulti ? '<span class="q-multi-badge">choose two</span>' : '');
+      (isMulti ? `<span class="q-multi-badge">choose ${multiCount === 3 ? 'three' : 'two'}</span>` : '');
 
     const text = document.createElement('div');
     text.className = 'q-text';
@@ -409,11 +410,11 @@ function handleSelect(qi, oi) {
   const sel = userAnswers[qi];
 
   if (isMulti) {
+    const maxSel = q.multiCount || 2;
     if (sel.has(oi)) {
       sel.delete(oi);
     } else {
-      // max 2 for multi
-      if (sel.size < 2) sel.add(oi);
+      if (sel.size < maxSel) sel.add(oi);
     }
   } else {
     sel.clear();
@@ -433,7 +434,7 @@ function handleSelect(qi, oi) {
 function checkSubmitReady() {
   const allAnswered = userAnswers.every((s, i) => {
     const q = shuffledQuestions[i];
-    return q.multi ? s.size === 2 : s.size === 1;
+    return q.multi ? s.size === (q.multiCount || 2) : s.size === 1;
   });
   document.getElementById('submit-btn').disabled = !allAnswered;
 }
@@ -441,7 +442,7 @@ function checkSubmitReady() {
 function updateProgress() {
   const answered = userAnswers.filter((s, i) => {
     const q = shuffledQuestions[i];
-    return q.multi ? s.size === 2 : s.size === 1;
+    return q.multi ? s.size === (q.multiCount || 2) : s.size === 1;
   }).length;
   const total = shuffledQuestions.length;
   const pct = Math.round(answered / total * 100);
